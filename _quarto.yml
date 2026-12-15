@@ -1,0 +1,23 @@
+project:
+  type: website        # tells Quarto: build a multi-page site, not one doc
+  output-dir: docs     # finished HTML goes in /docs, the folder GitHub Pages will serve
+
+website:
+  title: "Katherine Elizabeth Lovelace"   # shows top-left in the navbar; your call on the name
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - research.qmd
+      - teaching.qmd
+      - cv.qmd
+    right:
+      - icon: github
+        href: https://github.com/KatherineELovelace
+
+format:
+  html:
+    theme:
+      light: litera
+      dark: cyborg       # others i liked: slate, darkly
+    css: styles.css
