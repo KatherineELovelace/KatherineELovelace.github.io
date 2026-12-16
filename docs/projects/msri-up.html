@@ -279,10 +279,25 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="../cv.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../notes.html"> 
-<span class="menu-text">Notes</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-notes" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Notes</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-notes">    
+        <li>
+    <a class="dropdown-item" href="../notes-i-took.html">
+ <span class="dropdown-text">Notes I Took</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../notes-i-teach-from.html">
+ <span class="dropdown-text">Notes I Teach From</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../reading-log.html">
+ <span class="dropdown-text">Reading Log</span></a>
+  </li>  
+    </ul>
+  </li>
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -348,10 +363,43 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="some-cool-plots" class="level2">
 <h2 class="anchored" data-anchor-id="some-cool-plots">Some Cool Plots</h2>
+<div id="fig-pointclouds" class="quarto-layout-panel">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pointclouds-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../images/TP vs TN.png" class="img-fluid figure-img" alt="grid of true positive vs true negative regarding hot dogs"></p>
-<figcaption>True Postive versus True Negative <a href="https://biol607.github.io/lectures/power_analysis.html#17">source</a></figcaption>
+<p><img src="../images/gw-chirp-3d.gif" class="img-fluid figure-img" alt="3D point cloud of a gravitational-wave chirp"></p>
+<figcaption>GW chirp</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/noise-3d.gif" class="img-fluid figure-img" alt="3D point cloud of pure noise"></p>
+<figcaption>Pure noise</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pointclouds-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: 3D point clouds of a GW chirp (left) and pure noise (right). Source: <a href="https://giotto-ai.github.io/gtda-docs/0.3.0/notebooks/gravitational_waves_detection.html">giotto-tda docs</a>
+</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/how-is-persistence-measured.png" class="img-fluid figure-img" alt="How is persistence measured?"></p>
+<figcaption>How is persistence measured?</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/tp-vs-tn.png" class="img-fluid figure-img" alt="grid of true positive vs true negative regarding hot dogs"></p>
+<figcaption>True Positive versus True Negative <a href="https://biol607.github.io/lectures/power_analysis.html#17">source</a></figcaption>
 </figure>
 </div>
 

@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Katherine Elizabeth Lovelace",
+    "section": "",
+    "text": "I’m a PhD student in Statistics at the University of Washington, concentrating in Statistics in the Social Sciences. I use statistics to study people and society, with a focus on race and education in the United States. Throughout history, controlling knowledge and education has meant controlling people, and that is why education is where I want to work. One question I keep returning to is how we measure student success: test scores still decide who gets into gifted programs, college, and graduate school, even though they are neither equitable nor a full measure of what a student knows. I want to find better ways to measure how K–12 education policy shapes students’ lives, both in school and long after it.\nI came to statistics through two degrees from The Ohio State University: a BA in African American and African Studies and a BS in Mathematics. The first taught me how policies and systems shape communities. The second gave me the tools to analyze them. My current research, with Dr. Emanuela Furfaro on LLTeacher, looks at education from another angle: how AI and large language models can support learning in statistics courses. Our first paper, on students’ experiences with AI-guided assignments in a large introductory course, is on arXiv. My goal is to become a professor who pairs rigorous statistics with questions that matter to the communities they describe."
+  },
+  {
     "objectID": "projects/msri-up.html",
     "href": "projects/msri-up.html",
     "title": "Optimizing Gravitational Wave Detection Using Topological Data Analysis",
@@ -18,14 +25,7 @@
     "href": "projects/msri-up.html#some-cool-plots",
     "title": "Optimizing Gravitational Wave Detection Using Topological Data Analysis",
     "section": "Some Cool Plots",
-    "text": "Some Cool Plots\n\n\n\nTrue Postive versus True Negative source"
-  },
-  {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Notes",
-    "section": "",
-    "text": "Lecture 1: Decision Theory\n\n\nAutumn 2025\n\n\n\nSTAT 581\n\nSTAT 580s Theory Sequence\n\n\n\nIntroduces the decision-theoretic framework for statistical inference: loss, risk, and Bayes and minimax rules. Covers admissibility and the James-Stein estimator, showing why it beats the sample mean in higher dimensions.\n\n\n\n\n\n\n\n\n\n\nLecture 2: Basic Concepts of Large Sample Theory\n\n\nAutumn 2025\n\n\n\nSTAT 581\n\nSTAT 580s Theory Sequence\n\n\n\nCovers the modes of convergence, the continuous mapping theorem, Slutsky’s lemma, and the laws of large numbers and CLTs. Also develops stochastic order notation (O_P and o_P) and the multivariate delta method.\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Some Cool Plots\n\n\n\n\n\n\n\n\nGW chirp\n\n\n\n\n\n\n\nPure noise\n\n\n\n\n\n\nFigure 1: 3D point clouds of a GW chirp (left) and pure noise (right). Source: giotto-tda docs\n\n\n\n\n\n\nHow is persistence measured?\n\n\n\n\n\nTrue Positive versus True Negative source"
   },
   {
     "objectID": "research.html",
@@ -46,7 +46,7 @@
     "href": "research.html#ai-in-education",
     "title": "Research",
     "section": "AI in Education",
-    "text": "AI in Education\n\n\n\n\n\n\n\n\n\n\nAI-Guided Assignments in Practice: Students’ Experiences in a Large Introductory Statistics Course\n\n\nLooks at ways we can use AI and LLMs in teaching statistical courses. We currently have a paper ready for submission on the use of LLTeacher in STAT 311.\n\n\n\n\n\nOct 11, 2026\n\n\nEmanuela Furfaro, Katherine Elizabeth Lovelace, Yuhan Zhang, Simone Mosciatti\n\n\n\n\n\nNo matching items"
+    "text": "AI in Education\n\n\n\n\n\n\n\n\n\n\nAI-Guided Assignments in Practice: Students’ Experiences in a Large Introductory Statistics Course\n\n\nLooks at ways we can use AI and LLMs in teaching statistical courses. This paper reports students’ experiences with LLTeacher’s AI-guided assignments in a large introductory statistics course (STAT 311).\n\n\n\n\n\nOct 11, 2026\n\n\nEmanuela Furfaro, Katherine Elizabeth Lovelace, Yuhan Zhang, Simone Mosciatti\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "research.html#selected-articles",
@@ -63,6 +63,13 @@
     "text": "Other Projects\n\n\n\n\n\n\n\n\n\n\nHow to Win Basketball Games—the Intrinsic Dimension of the NBA?\n\n\nThis report examines the application of the HIDALGO algorithm on basketball data. We employ HIDALGO to estimate the intrinsic dimension (ID) of player tracking technology from the National Basketball Association (NBA).\n\n\n\n\n\nJun 16, 2026\n\n\nKatherine Elizabeth Lovelace\n\n\n\n\n\n\n\n\n\n\n\n\nOptimizing Gravitational Wave Detection Using Topological Data Analysis\n\n\nThe detection of gravitational waves is an important problem in physics, but this task proves difficult as the signals are embedded in background noise. We investigated the optimal topological feature extraction methods and machine learning models in detecting gravitational waves.\n\n\n\n\n\nJul 23, 2023\n\n\npersisTEAM: Emanuel Ayala López, Jillian Cervantes, and Katherine Elizabeth Lovelace\n\n\n\n\n\nNo matching items"
   },
   {
+    "objectID": "notes-i-teach-from.html",
+    "href": "notes-i-teach-from.html",
+    "title": "Notes I Teach From",
+    "section": "",
+    "text": "Coming soon."
+  },
+  {
     "objectID": "projects/prelim.html",
     "href": "projects/prelim.html",
     "title": "How to Win Basketball Games—the Intrinsic Dimension of the NBA?",
@@ -77,10 +84,17 @@
     "text": "The first three-point field-goal of the game between Cleveland Cavaliers (CLE) and the Golden State Warriors (GSW) on December 25th, 2015. This play can be watched here\n\n\n\n\n\nTemporal evolution of ID for the first three-point field of the game in the above gif."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Katherine Elizabeth Lovelace",
+    "objectID": "notes-i-took.html",
+    "href": "notes-i-took.html",
+    "title": "Notes I Took",
     "section": "",
-    "text": "I’m a PhD student in Statistics at the University of Washington, concentrating in Statistics in the Social Sciences. I use statistics to study people and society, with a focus on race and education in the United States. Throughout history, controlling knowledge and education has meant controlling people, and that is why education is where I want to work. One question I keep returning to is how we measure student success: test scores still decide who gets into gifted programs, college, and graduate school, even though they are neither equitable nor a full measure of what a student knows. I want to find better ways to measure how K–12 education policy shapes students’ lives, both in school and long after it.\nI came to statistics through two degrees from The Ohio State University: a BA in African American and African Studies and a BS in Mathematics. The first taught me how policies and systems shape communities. The second gave me the tools to analyze them. My current research, with Dr. Emanuela Furfaro on LLTeacher, looks at education from another angle: how AI and large language models can support learning in statistics courses. Our first paper, on students’ experiences with AI-guided assignments in a large introductory course, is on arXiv. My goal is to become a professor who pairs rigorous statistics with questions that matter to the communities they describe."
+    "text": "Lecture 1: Decision Theory\n\n\nAutumn 2025\n\n\n\nSTAT 581\n\nSTAT 580s Theory Sequence\n\n\n\nIntroduces the decision-theoretic framework for statistical inference: loss, risk, and Bayes and minimax rules. Covers admissibility and the James-Stein estimator, showing why it beats the sample mean in higher dimensions.\n\n\n\n\n\n\n\n\n\n\nLecture 2: Basic Concepts of Large Sample Theory\n\n\nAutumn 2025\n\n\n\nSTAT 581\n\nSTAT 580s Theory Sequence\n\n\n\nCovers the modes of convergence, the continuous mapping theorem, Slutsky’s lemma, and the laws of large numbers and CLTs. Also develops stochastic order notation (O_P and o_P) and the multivariate delta method.\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "reading-log.html",
+    "href": "reading-log.html",
+    "title": "Reading Log",
+    "section": "",
+    "text": "Coming soon."
   }
 ]

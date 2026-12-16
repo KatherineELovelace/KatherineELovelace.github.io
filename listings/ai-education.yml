@@ -3,5 +3,5 @@
   image: images/llteacher-logo.png
   image-alt: "LLTeacher Logo"
   date: 2026-10-11
-  description: "Looks at ways we can use AI and LLMs in teaching statistical courses. We currently have a paper ready for submission on the use of LLTeacher in STAT 311."
+  description: "Looks at ways we can use AI and LLMs in teaching statistical courses. This paper reports students' experiences with LLTeacher's AI-guided assignments in a large introductory statistics course (STAT 311)."
   path: https://arxiv.org/abs/2610.15834

@@ -1,7 +1,7 @@
 ---
-title: "Notes"
+title: "Notes I Took"
 listing:
-  contents: notes/notes.yml
+  contents: notes/notes-i-took.yml
   type: default
   categories: true
   sort: "date"

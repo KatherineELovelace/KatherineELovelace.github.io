@@ -14,4 +14,17 @@ The interactions between black holes create decaying periodic "chirp" signals kn
 
 ## Some Cool Plots
 
-![True Postive versus True Negative [source](https://biol607.github.io/lectures/power_analysis.html#17)](../images/TP vs TN.png){fig-alt="grid of true positive vs true negative regarding hot dogs"}
+::: {#fig-pointclouds layout-ncol=2}
+![GW chirp](../images/gw-chirp-3d.gif){fig-alt="3D point cloud of a gravitational-wave chirp"}
+
+![Pure noise](../images/noise-3d.gif){fig-alt="3D point cloud of pure noise"}
+
+3D point clouds of a GW chirp (left) and pure noise (right). Source: [giotto-tda docs](https://giotto-ai.github.io/gtda-docs/0.3.0/notebooks/gravitational_waves_detection.html)
+:::
+
+
+
+![How is persistence measured?](../images/how-is-persistence-measured.png){fig-alt="How is persistence measured?"}
+
+
+![True Positive versus True Negative [source](https://biol607.github.io/lectures/power_analysis.html#17)](../images/tp-vs-tn.png){fig-alt="grid of true positive vs true negative regarding hot dogs"}

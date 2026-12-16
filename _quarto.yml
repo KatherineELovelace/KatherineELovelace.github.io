@@ -15,7 +15,14 @@ website:
       - research.qmd
       - teaching.qmd
       - cv.qmd
-      - notes.qmd
+      - text: "Notes"
+        menu:
+          - text: "Notes I Took"
+            href: notes-i-took.qmd
+          - text: "Notes I Teach From"
+            href: notes-i-teach-from.qmd
+          - text: "Reading Log"
+            href: reading-log.qmd
     right:
       - icon: github
         href: https://github.com/KatherineELovelace
