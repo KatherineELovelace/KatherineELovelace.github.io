@@ -1,5 +1,7 @@
 - title: "AI-Guided Assignments in Practice: Students' Experiences in a Large Introductory Statistics Course"
   author: "Emanuela Furfaro, Katherine Elizabeth Lovelace, Yuhan Zhang, Simone Mosciatti"
+  image: images/llteacher-logo
+  image-alt: "LLTeacher Logo"
   date: 2026-10-11
-  description: "ONE or TWO sentences in your own words."
+  description: "Looks at ways we can use AI and LLMs in teaching statistical courses. We currently have a paper ready for submission on the use of LLTeacher in STAT 311."
   path: https://arxiv.org/abs/2610.15834

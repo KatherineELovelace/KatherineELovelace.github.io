@@ -18,7 +18,8 @@
 #   path: 
 
 - title: "STAT 581 Lecture 1: Decision Theory"
-  date: Autumn 2025
+  date: 2025-10-01          # used only to sort: start of Autumn 2025
+  subtitle: "Autumn 2025"   # what readers see
   categories: [STAT 580s Advanced Statistical Theory]
   description: "Coming Soon"
   path: notes/pdfs/stat-581-lec1-decision-theory.pdf

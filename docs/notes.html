@@ -89,9 +89,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-date','listing-categories','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-subtitle','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-date","listing-categories","listing-description"],
+      searchColumns: ["listing-title","listing-date","listing-subtitle","listing-categories","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -388,11 +388,14 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="U1RBVCUyMDU4MHMlMjBBZHZhbmNlZCUyMFN0YXRpc3RpY2FsJTIwVGhlb3J5" data-listing-date-sort="1735718400000">
+<div class="quarto-post image-right" data-index="0" data-categories="U1RBVCUyMDU4MHMlMjBBZHZhbmNlZCUyMFN0YXRpc3RpY2FsJTIwVGhlb3J5" data-listing-date-sort="1759302000000">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="notes/pdfs/stat-581-lec1-decision-theory.pdf" class="no-external">STAT 581 Lecture 1: Decision Theory</a>
 </h3>
+<div class="listing-subtitle">
+<a href="notes/pdfs/stat-581-lec1-decision-theory.pdf" class="no-external">Autumn 2025</a>
+</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('U1RBVCUyMDU4MHMlMjBBZHZhbmNlZCUyMFN0YXRpc3RpY2FsJTIwVGhlb3J5'); return false;">STAT 580s Advanced Statistical Theory</div>
@@ -404,9 +407,6 @@ window.Quarto = {
 </div>
 <div class="metadata">
 <a href="notes/pdfs/stat-581-lec1-decision-theory.pdf" class="no-external">
-<div class="listing-date">
-Jan 1, 2025
-</div>
 </a>
 </div>
 </div>

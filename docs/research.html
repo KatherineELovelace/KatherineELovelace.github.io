@@ -89,9 +89,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-author','listing-date','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-image','listing-image-alt','listing-date','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-description"],
+      searchColumns: ["listing-title","listing-author","listing-image","listing-image-alt","listing-date","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -445,12 +445,17 @@ window.Quarto = {
 <div id="listing-ai-ed" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
 <div class="quarto-post image-right" data-index="0" data-listing-date-sort="1791702000000">
+<div class="thumbnail"><a href="https://arxiv.org/abs/2610.15834" class="no-external">
+
+<img loading="lazy" src="images/llteacher-logo" class="thumbnail-image" alt="LLTeacher Logo">
+
+</a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="https://arxiv.org/abs/2610.15834" class="no-external">AI-Guided Assignments in Practice: Students’ Experiences in a Large Introductory Statistics Course</a>
 </h3>
 <div class="delink listing-description"><a href="https://arxiv.org/abs/2610.15834" class="no-external">
-<p>ONE or TWO sentences in your own words.</p>
+<p>Looks at ways we can use AI and LLMs in teaching statistical courses. We currently have a paper ready for submission on the use of LLTeacher in STAT 311.</p>
 </a></div>
 </div>
 <div class="metadata">
