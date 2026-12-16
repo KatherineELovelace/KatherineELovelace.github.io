@@ -117,9 +117,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-image','listing-image-alt','listing-date','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title"],
+      searchColumns: ["listing-title","listing-author","listing-image","listing-image-alt","listing-date","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -145,9 +145,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-author','listing-date','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-author','listing-image','listing-image-alt','listing-date','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-description"],
+      searchColumns: ["listing-title","listing-author","listing-image","listing-image-alt","listing-date","listing-description"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -393,6 +393,10 @@ window.Quarto = {
     <a class="nav-link" href="./cv.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./notes.html"> 
+<span class="menu-text">Notes</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
@@ -438,7 +442,7 @@ window.Quarto = {
 
 <section id="race-and-education" class="level2">
 <h2 class="anchored" data-anchor-id="race-and-education">Race and Education</h2>
-<p>(your Coming Soon text here)</p>
+<p>In the works.</p>
 </section>
 <section id="ai-in-education" class="level2">
 <h2 class="anchored" data-anchor-id="ai-in-education">AI in Education</h2>
@@ -447,7 +451,7 @@ window.Quarto = {
 <div class="quarto-post image-right" data-index="0" data-listing-date-sort="1791702000000">
 <div class="thumbnail"><a href="https://arxiv.org/abs/2610.15834" class="no-external">
 
-<img loading="lazy" src="images/llteacher-logo" class="thumbnail-image" alt="LLTeacher Logo">
+<img loading="lazy" src="images/llteacher-logo.png" class="thumbnail-image" alt="LLTeacher Logo">
 
 </a></div>
 <div class="body">
@@ -477,14 +481,28 @@ Emanuela Furfaro, Katherine Elizabeth Lovelace, Yuhan Zhang, Simone Mosciatti
 <h2 class="anchored" data-anchor-id="selected-articles">Selected Articles</h2>
 <div id="listing-articles" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1693551600000">
+<div class="thumbnail"><a href="https://www.siam.org/publications/siam-news/articles/hidden-figures-revealed-black-math-history-at-the-ohio-state-university/" class="no-external">
+
+<img loading="lazy" src="images/hidden-figures-logo.png" class="thumbnail-image" alt="Hidden Figures Math Workshops">
+
+</a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="https://link-to-the-article" class="no-external">Your SIAM News article title</a>
+<a href="https://www.siam.org/publications/siam-news/articles/hidden-figures-revealed-black-math-history-at-the-ohio-state-university/" class="no-external">Hidden Figures Revealed: Black Math History at The Ohio State University</a>
 </h3>
+<div class="delink listing-description"><a href="https://www.siam.org/publications/siam-news/articles/hidden-figures-revealed-black-math-history-at-the-ohio-state-university/" class="no-external">
+<p>Hidden Figures Revealed is the first comprehensive historical study of Black mathematicians at a single institution.</p>
+</a></div>
 </div>
 <div class="metadata">
-<a href="https://link-to-the-article" class="no-external">
+<a href="https://www.siam.org/publications/siam-news/articles/hidden-figures-revealed-black-math-history-at-the-ohio-state-university/" class="no-external">
+<div class="listing-date">
+Sep 1, 2023
+</div>
+<div class="listing-author">
+Ranthony A. Clark, Katherine Lovelace, and Hannah McDavid
+</div>
 </a>
 </div>
 </div>
@@ -496,22 +514,52 @@ Emanuela Furfaro, Katherine Elizabeth Lovelace, Yuhan Zhang, Simone Mosciatti
 <h2 class="anchored" data-anchor-id="other-projects">Other Projects</h2>
 <div id="listing-projects" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1767254400000">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1781593200000">
+<div class="thumbnail"><a href="projects/prelim.html" class="no-external">
+
+<img loading="lazy" src="images/prelim-title-slide.png" class="thumbnail-image" alt="How to Win Basketball Games—the Intrinsic Dimension of the NBA? Title Slide">
+
+</a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="" class="no-external">NBA B-ball</a>
+<a href="projects/prelim.html" class="no-external">How to Win Basketball Games—the Intrinsic Dimension of the NBA?</a>
 </h3>
-<div class="delink listing-description"><a href="" class="no-external">
-<p>Coming Soon</p>
+<div class="delink listing-description"><a href="projects/prelim.html" class="no-external">
+<p>This report examines the application of the HIDALGO algorithm on basketball data. We employ HIDALGO to estimate the intrinsic dimension (ID) of player tracking technology from the National Basketball Association (NBA).</p>
 </a></div>
 </div>
 <div class="metadata">
-<a href="" class="no-external">
+<a href="projects/prelim.html" class="no-external">
 <div class="listing-date">
-Jan 1, 2026
+Jun 16, 2026
 </div>
 <div class="listing-author">
 Katherine Elizabeth Lovelace
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1690095600000">
+<div class="thumbnail"><a href="projects/msri-up.html" class="no-external">
+
+<img loading="lazy" src="images/msri-up-title-slide.png" class="thumbnail-image" alt="Optimizing Gravitational Wave Detection Using Topological Data Analysis Title Slide">
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="projects/msri-up.html" class="no-external">Optimizing Gravitational Wave Detection Using Topological Data Analysis</a>
+</h3>
+<div class="delink listing-description"><a href="projects/msri-up.html" class="no-external">
+<p>The detection of gravitational waves is an important problem in physics, but this task proves difficult as the signals are embedded in background noise. We investigated the optimal topological feature extraction methods and machine learning models in detecting gravitational waves.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="projects/msri-up.html" class="no-external">
+<div class="listing-date">
+Jul 23, 2023
+</div>
+<div class="listing-author">
+persisTEAM: Emanuel Ayala López, Jillian Cervantes, and Katherine Elizabeth Lovelace
 </div>
 </a>
 </div>

@@ -1,4 +1,23 @@
-- title: "NBA B-ball"
+- title: "How to Win Basketball Games—the Intrinsic Dimension of the NBA?"
   author: "Katherine Elizabeth Lovelace"
-  date: Spring 2026
-  description: "Coming Soon"
+  image: images/prelim-title-slide.png
+  image-alt: "How to Win Basketball Games—the Intrinsic Dimension of the NBA? Title Slide"
+  date: 2026-06-16
+  description: >-
+    This report examines the application of the HIDALGO algorithm on basketball data.
+    We employ HIDALGO to estimate the intrinsic dimension (ID) of player tracking technology 
+    from the National Basketball Association (NBA).
+  path: projects/prelim.html
+  
+  
+- title: "Optimizing Gravitational Wave Detection Using Topological Data Analysis"
+  author: "persisTEAM: Emanuel Ayala López, Jillian Cervantes, and Katherine Elizabeth Lovelace"
+  image: images/msri-up-title-slide.png
+  image-alt: "Optimizing Gravitational Wave Detection Using Topological Data Analysis Title Slide"
+  date: 2023-07-23
+  description: >-
+    The detection of gravitational waves is an important problem in physics, but this 
+    task proves difficult as the signals are embedded in background noise. 
+    We investigated the optimal topological feature extraction methods 
+    and machine learning models in detecting gravitational waves. 
+  path: projects/msri-up.html

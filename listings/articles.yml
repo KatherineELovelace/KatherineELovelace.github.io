@@ -1,2 +1,7 @@
-- title: "Your SIAM News article title"
-  path: https://link-to-the-article
+- title: "Hidden Figures Revealed: Black Math History at The Ohio State University"
+  author: "Ranthony A. Clark, Katherine Lovelace, and Hannah McDavid"
+  image: images/hidden-figures-logo.png
+  image-alt: "Hidden Figures Math Workshops"
+  date: 2023-09-01
+  description: "Hidden Figures Revealed is the first comprehensive historical study of Black mathematicians at a single institution."
+  path: https://www.siam.org/publications/siam-news/articles/hidden-figures-revealed-black-math-history-at-the-ohio-state-university/

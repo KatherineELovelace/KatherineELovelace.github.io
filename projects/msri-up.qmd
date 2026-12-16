@@ -1,0 +1,17 @@
+---
+title: "Optimizing Gravitational Wave Detection Using Topological Data Analysis"
+author: "persisTEAM: Emanuel Ayala López, Jillian Cervantes, and Katherine Elizabeth Lovelace"
+date: 2023-07-23
+---
+
+## Abstract
+
+The interactions between black holes create decaying periodic "chirp" signals known as gravitational waves. The detection of gravitational waves is an important problem in physics, but this task proves difficult as the signals are embedded in background noise. We investigate the optimal topological feature extraction methods and machine learning models in detecting gravitational waves. In 2019, Bresten and Jung determined that using persistence vectors as topological features for input to a convolutional neural network (CNN) results in a better classifier than the traditional CNN method. We evaluate persistence vectors in comparison with other topological features, including persistence landscapes, persistence images, and persistence entropy. Our aim is to determine whether a CNN is truly necessary, or if better topological features with a simpler classifier (such as logistic regression, random forest, support vector classifier, and multi-layer perceptron) can achieve similar results. We determine that Bresten and Jung's persistence vectors feature extraction method with a support vector classifier achieved the best results without using a CNN, at 0.943 AUC. However, the persistence vectors with the CNN is still the best classifier at a AUC score of 0.97.
+
+- The full written report can be found [here (PDF)](../files/msri-up-report.pdf)
+- The presentation slides can be found [here (PDF)](../files/msri-up-slides.pdf)
+
+
+## Some Cool Plots
+
+![True Postive versus True Negative [source](https://biol607.github.io/lectures/power_analysis.html#17)](../images/TP vs TN.png){fig-alt="grid of true positive vs true negative regarding hot dogs"}

@@ -1,0 +1,25 @@
+---
+title: "How to Win Basketball Games—the Intrinsic Dimension of the NBA?"
+author: "Katherine Elizabeth Lovelace"
+date: 2026-06-16
+---
+
+# Description
+
+There has been an influx of sports tracking technology that has led to increasingly more complex and high dimensional datasets. One such technology is “the SportVU NBA player tracking technology [which] captures players movements at 25 frames per second” (Santos-Fernandez et al. 2022). Traditional sports analytics focused on what happened (e.g. did the shot go in). Intrinsic Dimension gives a window into how it happened and why. Informally, ID is the smallest number of parameters on the data for which no or little information is lost. This report examines to what extent the proposed methods accomplish the goals described by Santos-Fernandez et al. (2022) as well as determine to what extent these methods actually
+
+1. Guide coaches to be more effective play callers/creators
+2. Provide new competitive advantages
+3. Reveal hidden dynamics in players’ interactions
+
+Our final conclusion and contribution was that ID estimation may prove to provide sufficient tools for data reduction and offer new ways to discuss sports teams’ performances; however, there is still a large gap in how ID estimation results in games won. The paper written by Santos-Fernandez et al. (2022) demonstrates this shortcoming through the lens of professional basketball. Showcasing that much more research and development is needed in the field of statistical sports analysis.
+
+- The full written report can be found [here (PDF)](../files/prelim-report.pdf)
+- The presentation slides can be found [here (PDF)](../files/prelim-slides.pdf)
+
+
+## Some Cool Plots
+
+![The first three-point field-goal of the game between Cleveland Cavaliers (CLE) and the Golden State Warriors (GSW) on December 25th, 2015. This play can be watched [here](https://www.youtube.com/watch?v=jb57MFQLoRo&t=17s)](../images/event 15 1st 3-pt.gif){fig-alt="First 3pt GIF from CLE vs GSW"}
+
+![Temporal evolution of ID for the first three-point field of the game in the above gif.](../images/ev15_combined.gif){fig-alt="Trajecotroy plot (top) and ID Evolution over time (bottom)"}

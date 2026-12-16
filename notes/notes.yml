@@ -1,12 +1,12 @@
 # - title: "TITLE"
 #   date: 
-#   categories: [STAT 512]
+#   categories: ["STAT 512", "MS Theory Exam"]
 #   description: "Coming Soon"
 #   path: 
 #   
 # - title: "TITLE"
 #   date: 
-#   categories: [STAT 513]
+#   categories: ["STAT 513", "MS Theory Exam"]
 #   description: "Coming Soon"
 #   path: 
 # 
@@ -17,9 +17,23 @@
 #   description: "Coming Soon"
 #   path: 
 
-- title: "STAT 581 Lecture 1: Decision Theory"
+- title: "Lecture 1: Decision Theory"
   date: 2025-10-01          # used only to sort: start of Autumn 2025
   subtitle: "Autumn 2025"   # what readers see
-  categories: [STAT 580s Advanced Statistical Theory]
-  description: "Coming Soon"
+  categories: ["STAT 581", "STAT 580s Theory Sequence"]
+  description: >-
+    Introduces the decision-theoretic framework for statistical inference: 
+    loss, risk, and Bayes and minimax rules.
+    Covers admissibility and the James-Stein estimator, showing why it beats the 
+    sample mean in higher dimensions.
   path: notes/pdfs/stat-581-lec1-decision-theory.pdf
+  
+- title: "Lecture 2: Basic Concepts of Large Sample Theory"
+  date: 2025-10-01          
+  subtitle: "Autumn 2025"  
+  categories: ["STAT 581", "STAT 580s Theory Sequence"]
+  description: >-
+    Covers the modes of convergence, the continuous mapping theorem, Slutsky's lemma, 
+    and the laws of large numbers and CLTs. Also develops stochastic order notation 
+    (O_P and o_P) and the multivariate delta method.
+  path: notes/pdfs/stat-581-lec2-basic-concepts-of-large-sample-theory.pdf

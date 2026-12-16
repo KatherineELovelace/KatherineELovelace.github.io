@@ -1,24 +1,45 @@
 [
   {
+    "objectID": "projects/msri-up.html",
+    "href": "projects/msri-up.html",
+    "title": "Optimizing Gravitational Wave Detection Using Topological Data Analysis",
+    "section": "",
+    "text": "The interactions between black holes create decaying periodic “chirp” signals known as gravitational waves. The detection of gravitational waves is an important problem in physics, but this task proves difficult as the signals are embedded in background noise. We investigate the optimal topological feature extraction methods and machine learning models in detecting gravitational waves. In 2019, Bresten and Jung determined that using persistence vectors as topological features for input to a convolutional neural network (CNN) results in a better classifier than the traditional CNN method. We evaluate persistence vectors in comparison with other topological features, including persistence landscapes, persistence images, and persistence entropy. Our aim is to determine whether a CNN is truly necessary, or if better topological features with a simpler classifier (such as logistic regression, random forest, support vector classifier, and multi-layer perceptron) can achieve similar results. We determine that Bresten and Jung’s persistence vectors feature extraction method with a support vector classifier achieved the best results without using a CNN, at 0.943 AUC. However, the persistence vectors with the CNN is still the best classifier at a AUC score of 0.97.\n\nThe full written report can be found here (PDF)\nThe presentation slides can be found here (PDF)"
+  },
+  {
+    "objectID": "projects/msri-up.html#abstract",
+    "href": "projects/msri-up.html#abstract",
+    "title": "Optimizing Gravitational Wave Detection Using Topological Data Analysis",
+    "section": "",
+    "text": "The interactions between black holes create decaying periodic “chirp” signals known as gravitational waves. The detection of gravitational waves is an important problem in physics, but this task proves difficult as the signals are embedded in background noise. We investigate the optimal topological feature extraction methods and machine learning models in detecting gravitational waves. In 2019, Bresten and Jung determined that using persistence vectors as topological features for input to a convolutional neural network (CNN) results in a better classifier than the traditional CNN method. We evaluate persistence vectors in comparison with other topological features, including persistence landscapes, persistence images, and persistence entropy. Our aim is to determine whether a CNN is truly necessary, or if better topological features with a simpler classifier (such as logistic regression, random forest, support vector classifier, and multi-layer perceptron) can achieve similar results. We determine that Bresten and Jung’s persistence vectors feature extraction method with a support vector classifier achieved the best results without using a CNN, at 0.943 AUC. However, the persistence vectors with the CNN is still the best classifier at a AUC score of 0.97.\n\nThe full written report can be found here (PDF)\nThe presentation slides can be found here (PDF)"
+  },
+  {
+    "objectID": "projects/msri-up.html#some-cool-plots",
+    "href": "projects/msri-up.html#some-cool-plots",
+    "title": "Optimizing Gravitational Wave Detection Using Topological Data Analysis",
+    "section": "Some Cool Plots",
+    "text": "Some Cool Plots\n\n\n\nTrue Postive versus True Negative source"
+  },
+  {
     "objectID": "notes.html",
     "href": "notes.html",
     "title": "Notes",
     "section": "",
-    "text": "STAT 581 Lecture 1: Decision Theory\n\n\nAutumn 2025\n\n\n\nSTAT 580s Advanced Statistical Theory\n\n\n\nComing Soon\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Lecture 1: Decision Theory\n\n\nAutumn 2025\n\n\n\nSTAT 581\n\nSTAT 580s Theory Sequence\n\n\n\nIntroduces the decision-theoretic framework for statistical inference: loss, risk, and Bayes and minimax rules. Covers admissibility and the James-Stein estimator, showing why it beats the sample mean in higher dimensions.\n\n\n\n\n\n\n\n\n\n\nLecture 2: Basic Concepts of Large Sample Theory\n\n\nAutumn 2025\n\n\n\nSTAT 581\n\nSTAT 580s Theory Sequence\n\n\n\nCovers the modes of convergence, the continuous mapping theorem, Slutsky’s lemma, and the laws of large numbers and CLTs. Also develops stochastic order notation (O_P and o_P) and the multivariate delta method.\n\n\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "(your Coming Soon text here)"
+    "text": "In the works."
   },
   {
     "objectID": "research.html#race-and-education",
     "href": "research.html#race-and-education",
     "title": "Research",
     "section": "",
-    "text": "(your Coming Soon text here)"
+    "text": "In the works."
   },
   {
     "objectID": "research.html#ai-in-education",
@@ -32,14 +53,28 @@
     "href": "research.html#selected-articles",
     "title": "Research",
     "section": "Selected Articles",
-    "text": "Selected Articles\n\n\n\n\n\nYour SIAM News article title\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "Selected Articles\n\n\n\n\n\n\n\n\n\n\nHidden Figures Revealed: Black Math History at The Ohio State University\n\n\nHidden Figures Revealed is the first comprehensive historical study of Black mathematicians at a single institution.\n\n\n\n\n\nSep 1, 2023\n\n\nRanthony A. Clark, Katherine Lovelace, and Hannah McDavid\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "research.html#other-projects",
     "href": "research.html#other-projects",
     "title": "Research",
     "section": "Other Projects",
-    "text": "Other Projects\n\n\n\n\n\nNBA B-ball\n\n\nComing Soon\n\n\n\n\n\nJan 1, 2026\n\n\nKatherine Elizabeth Lovelace\n\n\n\n\n\nNo matching items"
+    "text": "Other Projects\n\n\n\n\n\n\n\n\n\n\nHow to Win Basketball Games—the Intrinsic Dimension of the NBA?\n\n\nThis report examines the application of the HIDALGO algorithm on basketball data. We employ HIDALGO to estimate the intrinsic dimension (ID) of player tracking technology from the National Basketball Association (NBA).\n\n\n\n\n\nJun 16, 2026\n\n\nKatherine Elizabeth Lovelace\n\n\n\n\n\n\n\n\n\n\n\n\nOptimizing Gravitational Wave Detection Using Topological Data Analysis\n\n\nThe detection of gravitational waves is an important problem in physics, but this task proves difficult as the signals are embedded in background noise. We investigated the optimal topological feature extraction methods and machine learning models in detecting gravitational waves.\n\n\n\n\n\nJul 23, 2023\n\n\npersisTEAM: Emanuel Ayala López, Jillian Cervantes, and Katherine Elizabeth Lovelace\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/prelim.html",
+    "href": "projects/prelim.html",
+    "title": "How to Win Basketball Games—the Intrinsic Dimension of the NBA?",
+    "section": "",
+    "text": "There has been an influx of sports tracking technology that has led to increasingly more complex and high dimensional datasets. One such technology is “the SportVU NBA player tracking technology [which] captures players movements at 25 frames per second” (Santos-Fernandez et al. 2022). Traditional sports analytics focused on what happened (e.g. did the shot go in). Intrinsic Dimension gives a window into how it happened and why. Informally, ID is the smallest number of parameters on the data for which no or little information is lost. This report examines to what extent the proposed methods accomplish the goals described by Santos-Fernandez et al. (2022) as well as determine to what extent these methods actually\n\nGuide coaches to be more effective play callers/creators\nProvide new competitive advantages\nReveal hidden dynamics in players’ interactions\n\nOur final conclusion and contribution was that ID estimation may prove to provide sufficient tools for data reduction and offer new ways to discuss sports teams’ performances; however, there is still a large gap in how ID estimation results in games won. The paper written by Santos-Fernandez et al. (2022) demonstrates this shortcoming through the lens of professional basketball. Showcasing that much more research and development is needed in the field of statistical sports analysis.\n\nThe full written report can be found here (PDF)\nThe presentation slides can be found here (PDF)\n\n\n\n\n\n\nThe first three-point field-goal of the game between Cleveland Cavaliers (CLE) and the Golden State Warriors (GSW) on December 25th, 2015. This play can be watched here\n\n\n\n\n\nTemporal evolution of ID for the first three-point field of the game in the above gif."
+  },
+  {
+    "objectID": "projects/prelim.html#some-cool-plots",
+    "href": "projects/prelim.html#some-cool-plots",
+    "title": "How to Win Basketball Games—the Intrinsic Dimension of the NBA?",
+    "section": "",
+    "text": "The first three-point field-goal of the game between Cleveland Cavaliers (CLE) and the Golden State Warriors (GSW) on December 25th, 2015. This play can be watched here\n\n\n\n\n\nTemporal evolution of ID for the first three-point field of the game in the above gif."
   },
   {
     "objectID": "index.html",
