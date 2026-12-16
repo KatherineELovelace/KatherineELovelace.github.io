@@ -1,4 +1,32 @@
 ---
 title: "Research"
+listing:
+  - id: ai-ed
+    contents: listings/ai-education.yml
+    type: default
+  - id: articles
+    contents: listings/articles.yml
+    type: default
+  - id: projects
+    contents: listings/projects.yml
+    type: default
 ---
 
+## Race and Education
+
+(your Coming Soon text here)
+
+## AI in Education
+
+::: {#ai-ed}
+:::
+
+## Selected Articles
+
+::: {#articles}
+:::
+
+## Other Projects
+
+::: {#projects}
+:::

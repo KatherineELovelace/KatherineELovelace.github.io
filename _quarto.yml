@@ -11,6 +11,7 @@ website:
       - research.qmd
       - teaching.qmd
       - cv.qmd
+      - notes.qmd
     right:
       - icon: github
         href: https://github.com/KatherineELovelace

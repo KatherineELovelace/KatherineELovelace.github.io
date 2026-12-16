@@ -1,0 +1,8 @@
+---
+title: "Notes"
+listing:
+  contents: notes/notes.yml
+  type: default
+  categories: true
+  sort: "date"
+---
